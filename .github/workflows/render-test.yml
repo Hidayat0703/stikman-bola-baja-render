@@ -1,0 +1,36 @@
+# render-test: one small Actions run to measure real s/frame and KB/frame
+# on the GitHub runner before committing to the full render.
+# Trigger: workflow_dispatch only. Renders frames 1-10 of Bola Baja v3.
+name: render-test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender
+        id: cache-blender
+        uses: actions/cache@v4
+        with:
+          path: ~/blender-5.2.5
+          key: blender-5.2.5-linux-x64
+      - name: Install Blender 5.2.5
+        if: steps.cache-blender.outputs.cache-hit != 'true'
+        run: |
+          cd ~
+          curl -fL -o blender.tar.xz https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz || curl -fL -o blender.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz
+          tar -xf blender.tar.xz
+          mv blender-5.2.5-linux-x64 blender-5.2.5
+          ~/blender-5.2.5/blender --version
+      - name: Render frames 1-10
+        run: |
+          xvfb-run -a ~/blender-5.2.5/blender -b --factory-startup --python kit/render.py -- story --frames 1-10 --frames-dir test10
+          ls -la story/test10/
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-1-10
+          path: story/test10/
+          retention-days: 5

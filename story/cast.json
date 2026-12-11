@@ -1,0 +1,28 @@
+{
+ "chars": {
+  "dali": {
+   "outfit": "#2B6FDB",
+   "trim": "#FFD23F",
+   "hat": "none",
+   "hair": "side_part",
+   "hair_color": "#6B4226",
+   "facial": "mustache",
+   "extras": [
+    "buttons"
+   ],
+   "height": 1.0
+  },
+  "edison": {
+   "outfit": "#2B6FDB",
+   "trim": "#FFD23F",
+   "hat": "none",
+   "hair": "side_part",
+   "hair_color": "#9a9a9a",
+   "facial": "none",
+   "extras": [
+    "buttons"
+   ],
+   "height": 1.0
+  }
+ }
+}

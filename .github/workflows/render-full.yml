@@ -1,0 +1,58 @@
+# render-full: Bola Baja v3 full render, split into parallel chunks.
+# Trigger: workflow_dispatch only (never on push).
+# Chunk sizes are set from the measured test-run s/frame so each job
+# stays under the 6-hour job limit with setup margin.
+# Each job uploads its own artifact; download all, then delete artifacts.
+# NOTE: dissolves in the edit degrade to hard cuts in the main pass
+# (the kit renders the other side of a dissolve only with --handles),
+# so no --handles jobs are needed.
+name: render-full
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { chunk: c01, range: "1-120" }
+          - { chunk: c02, range: "121-240" }
+          - { chunk: c03, range: "241-360" }
+          - { chunk: c04, range: "361-480" }
+          - { chunk: c05, range: "481-600" }
+          - { chunk: c06, range: "601-720" }
+          - { chunk: c07, range: "721-840" }
+          - { chunk: c08, range: "841-960" }
+          - { chunk: c09, range: "961-1080" }
+          - { chunk: c10, range: "1081-1200" }
+          - { chunk: c11, range: "1201-1320" }
+          - { chunk: c12, range: "1321-1440" }
+          - { chunk: c13, range: "1441-1560" }
+          - { chunk: c14, range: "1561-1672" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender
+        id: cache-blender
+        uses: actions/cache@v4
+        with:
+          path: ~/blender-5.2.5
+          key: blender-5.2.5-linux-x64
+      - name: Install Blender 5.2.5
+        if: steps.cache-blender.outputs.cache-hit != 'true'
+        run: |
+          cd ~
+          curl -fL -o blender.tar.xz https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz || curl -fL -o blender.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz
+          tar -xf blender.tar.xz
+          mv blender-5.2.5-linux-x64 blender-5.2.5
+      - name: Render frames ${{ matrix.range }}
+        run: |
+          xvfb-run -a ~/blender-5.2.5/blender -b --factory-startup --python kit/render.py -- story --frames ${{ matrix.range }} --frames-dir ${{ matrix.chunk }}
+          ls story/${{ matrix.chunk }}/ | wc -l
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: story/${{ matrix.chunk }}/
+          retention-days: 5

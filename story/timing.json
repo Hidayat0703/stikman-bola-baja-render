@@ -1,0 +1,975 @@
+{
+ "voice_end": 69.68,
+ "video_end": 69.68,
+ "engine": "elevenlabs",
+ "voice": "Fihsar (ElevenLabs)",
+ "words_per_minute": 143,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Bisakah kamu jadi jenius cuma dengan menggenggam bola baja?",
+   "start": 0.0,
+   "end": 3.7,
+   "words": [
+    {
+     "w": "Bisakah",
+     "s": 0.0,
+     "e": 0.46
+    },
+    {
+     "w": "kamu",
+     "s": 0.46,
+     "e": 0.72
+    },
+    {
+     "w": "jadi",
+     "s": 0.72,
+     "e": 0.96
+    },
+    {
+     "w": "jenius",
+     "s": 0.96,
+     "e": 1.4
+    },
+    {
+     "w": "cuma",
+     "s": 1.4,
+     "e": 2.28
+    },
+    {
+     "w": "dengan",
+     "s": 2.28,
+     "e": 2.54
+    },
+    {
+     "w": "menggenggam",
+     "s": 2.54,
+     "e": 3.06
+    },
+    {
+     "w": "bola",
+     "s": 3.06,
+     "e": 3.26
+    },
+    {
+     "w": "baja?",
+     "s": 3.26,
+     "e": 3.7
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Caranya gampang.",
+   "start": 4.28,
+   "end": 5.22,
+   "words": [
+    {
+     "w": "Caranya",
+     "s": 4.28,
+     "e": 4.66
+    },
+    {
+     "w": "gampang.",
+     "s": 4.66,
+     "e": 5.22
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Duduk di kursi, genggam satu bola baja di tiap tangan dan biarkan lenganmu lemas di atas piring logam di lantai.",
+   "start": 5.62,
+   "end": 11.98,
+   "words": [
+    {
+     "w": "Duduk",
+     "s": 5.62,
+     "e": 5.92
+    },
+    {
+     "w": "di",
+     "s": 5.92,
+     "e": 6.08
+    },
+    {
+     "w": "kursi,",
+     "s": 6.08,
+     "e": 6.48
+    },
+    {
+     "w": "genggam",
+     "s": 6.88,
+     "e": 7.2
+    },
+    {
+     "w": "satu",
+     "s": 7.2,
+     "e": 7.44
+    },
+    {
+     "w": "bola",
+     "s": 7.44,
+     "e": 7.7
+    },
+    {
+     "w": "baja",
+     "s": 7.7,
+     "e": 8.02
+    },
+    {
+     "w": "di",
+     "s": 8.02,
+     "e": 8.18
+    },
+    {
+     "w": "tiap",
+     "s": 8.18,
+     "e": 8.4
+    },
+    {
+     "w": "tangan",
+     "s": 8.4,
+     "e": 8.96
+    },
+    {
+     "w": "dan",
+     "s": 8.96,
+     "e": 9.18
+    },
+    {
+     "w": "biarkan",
+     "s": 9.18,
+     "e": 9.58
+    },
+    {
+     "w": "lenganmu",
+     "s": 9.58,
+     "e": 10.1
+    },
+    {
+     "w": "lemas",
+     "s": 10.1,
+     "e": 10.48
+    },
+    {
+     "w": "di",
+     "s": 10.48,
+     "e": 10.66
+    },
+    {
+     "w": "atas",
+     "s": 10.66,
+     "e": 10.88
+    },
+    {
+     "w": "piring",
+     "s": 10.88,
+     "e": 11.08
+    },
+    {
+     "w": "logam",
+     "s": 11.08,
+     "e": 11.46
+    },
+    {
+     "w": "di",
+     "s": 11.46,
+     "e": 11.58
+    },
+    {
+     "w": "lantai.",
+     "s": 11.58,
+     "e": 11.98
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Saat kamu mulai tertidur, tanganmu lemas, bolanya jatuh, bunyinya membangunkanmu.",
+   "start": 12.5,
+   "end": 17.8,
+   "words": [
+    {
+     "w": "Saat",
+     "s": 12.5,
+     "e": 12.84
+    },
+    {
+     "w": "kamu",
+     "s": 12.84,
+     "e": 13.04
+    },
+    {
+     "w": "mulai",
+     "s": 13.04,
+     "e": 13.28
+    },
+    {
+     "w": "tertidur,",
+     "s": 13.28,
+     "e": 13.84
+    },
+    {
+     "w": "tanganmu",
+     "s": 14.08,
+     "e": 14.48
+    },
+    {
+     "w": "lemas,",
+     "s": 14.48,
+     "e": 14.96
+    },
+    {
+     "w": "bolanya",
+     "s": 15.22,
+     "e": 15.5
+    },
+    {
+     "w": "jatuh,",
+     "s": 15.5,
+     "e": 16.06
+    },
+    {
+     "w": "bunyinya",
+     "s": 16.42,
+     "e": 16.94
+    },
+    {
+     "w": "membangunkanmu.",
+     "s": 16.94,
+     "e": 17.8
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Thomas Edison memakai trik ini.",
+   "start": 18.3,
+   "end": 19.92,
+   "words": [
+    {
+     "w": "Thomas",
+     "s": 18.3,
+     "e": 18.62
+    },
+    {
+     "w": "Edison",
+     "s": 18.62,
+     "e": 19.02
+    },
+    {
+     "w": "memakai",
+     "s": 19.02,
+     "e": 19.48
+    },
+    {
+     "w": "trik",
+     "s": 19.48,
+     "e": 19.72
+    },
+    {
+     "w": "ini.",
+     "s": 19.72,
+     "e": 19.92
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Bola baja di kedua tangan, piring logam di bawahnya.",
+   "start": 20.36,
+   "end": 23.04,
+   "words": [
+    {
+     "w": "Bola",
+     "s": 20.36,
+     "e": 20.54
+    },
+    {
+     "w": "baja",
+     "s": 20.54,
+     "e": 20.84
+    },
+    {
+     "w": "di",
+     "s": 20.84,
+     "e": 21.0
+    },
+    {
+     "w": "kedua",
+     "s": 21.0,
+     "e": 21.22
+    },
+    {
+     "w": "tangan,",
+     "s": 21.22,
+     "e": 21.68
+    },
+    {
+     "w": "piring",
+     "s": 21.92,
+     "e": 22.1
+    },
+    {
+     "w": "logam",
+     "s": 22.1,
+     "e": 22.48
+    },
+    {
+     "w": "di",
+     "s": 22.48,
+     "e": 22.6
+    },
+    {
+     "w": "bawahnya.",
+     "s": 22.6,
+     "e": 23.04
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Salvador Dalí pakai kunci kuningan di atas piring.",
+   "start": 23.48,
+   "end": 26.08,
+   "words": [
+    {
+     "w": "Salvador",
+     "s": 23.48,
+     "e": 23.88
+    },
+    {
+     "w": "Dalí",
+     "s": 23.88,
+     "e": 24.38
+    },
+    {
+     "w": "pakai",
+     "s": 24.38,
+     "e": 24.66
+    },
+    {
+     "w": "kunci",
+     "s": 24.66,
+     "e": 25.02
+    },
+    {
+     "w": "kuningan",
+     "s": 25.02,
+     "e": 25.48
+    },
+    {
+     "w": "di",
+     "s": 25.48,
+     "e": 25.58
+    },
+    {
+     "w": "atas",
+     "s": 25.58,
+     "e": 25.78
+    },
+    {
+     "w": "piring.",
+     "s": 25.78,
+     "e": 26.08
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Dia menyebutnya slumber with a key.",
+   "start": 26.4,
+   "end": 28.48,
+   "words": [
+    {
+     "w": "Dia",
+     "s": 26.4,
+     "e": 26.62
+    },
+    {
+     "w": "menyebutnya",
+     "s": 26.62,
+     "e": 27.2
+    },
+    {
+     "w": "slumber",
+     "s": 27.2,
+     "e": 27.8
+    },
+    {
+     "w": "with",
+     "s": 27.8,
+     "e": 28.12
+    },
+    {
+     "w": "a",
+     "s": 28.12,
+     "e": 28.24
+    },
+    {
+     "w": "key.",
+     "s": 28.24,
+     "e": 28.48
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Rahasianya ada di keadaan setengah tidur yang bernama hypnagogia.",
+   "start": 29.04,
+   "end": 33.08,
+   "words": [
+    {
+     "w": "Rahasianya",
+     "s": 29.04,
+     "e": 29.82
+    },
+    {
+     "w": "ada",
+     "s": 29.82,
+     "e": 30.14
+    },
+    {
+     "w": "di",
+     "s": 30.14,
+     "e": 30.3
+    },
+    {
+     "w": "keadaan",
+     "s": 30.3,
+     "e": 30.7
+    },
+    {
+     "w": "setengah",
+     "s": 30.7,
+     "e": 31.06
+    },
+    {
+     "w": "tidur",
+     "s": 31.06,
+     "e": 31.42
+    },
+    {
+     "w": "yang",
+     "s": 31.42,
+     "e": 31.6
+    },
+    {
+     "w": "bernama",
+     "s": 31.6,
+     "e": 32.0
+    },
+    {
+     "w": "hypnagogia.",
+     "s": 32.0,
+     "e": 33.08
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Peralihan dari sadar ke tidur, tahap tidur paling ringan yang disebut N1.",
+   "start": 33.46,
+   "end": 38.06,
+   "words": [
+    {
+     "w": "Peralihan",
+     "s": 33.46,
+     "e": 34.0
+    },
+    {
+     "w": "dari",
+     "s": 34.0,
+     "e": 34.2
+    },
+    {
+     "w": "sadar",
+     "s": 34.2,
+     "e": 34.66
+    },
+    {
+     "w": "ke",
+     "s": 34.66,
+     "e": 34.78
+    },
+    {
+     "w": "tidur,",
+     "s": 34.78,
+     "e": 35.16
+    },
+    {
+     "w": "tahap",
+     "s": 35.42,
+     "e": 35.68
+    },
+    {
+     "w": "tidur",
+     "s": 35.68,
+     "e": 35.92
+    },
+    {
+     "w": "paling",
+     "s": 35.92,
+     "e": 36.14
+    },
+    {
+     "w": "ringan",
+     "s": 36.14,
+     "e": 36.54
+    },
+    {
+     "w": "yang",
+     "s": 36.54,
+     "e": 36.92
+    },
+    {
+     "w": "disebut",
+     "s": 36.92,
+     "e": 37.34
+    },
+    {
+     "w": "N1.",
+     "s": 37.34,
+     "e": 38.06
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Otak berpindah dari gelombang alfa ke theta.",
+   "start": 38.56,
+   "end": 41.24,
+   "words": [
+    {
+     "w": "Otak",
+     "s": 38.56,
+     "e": 38.92
+    },
+    {
+     "w": "berpindah",
+     "s": 38.92,
+     "e": 39.52
+    },
+    {
+     "w": "dari",
+     "s": 39.52,
+     "e": 39.74
+    },
+    {
+     "w": "gelombang",
+     "s": 39.74,
+     "e": 40.08
+    },
+    {
+     "w": "alfa",
+     "s": 40.08,
+     "e": 40.48
+    },
+    {
+     "w": "ke",
+     "s": 40.48,
+     "e": 40.82
+    },
+    {
+     "w": "theta.",
+     "s": 40.82,
+     "e": 41.24
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Di sini logika mengendur dan otak menghubungkan ide-ide yang tak berhubungan.",
+   "start": 41.62,
+   "end": 46.32,
+   "words": [
+    {
+     "w": "Di",
+     "s": 41.62,
+     "e": 41.85
+    },
+    {
+     "w": "sini",
+     "s": 41.85,
+     "e": 42.08
+    },
+    {
+     "w": "logika",
+     "s": 42.08,
+     "e": 42.8
+    },
+    {
+     "w": "mengendur",
+     "s": 42.8,
+     "e": 43.36
+    },
+    {
+     "w": "dan",
+     "s": 43.36,
+     "e": 43.7
+    },
+    {
+     "w": "otak",
+     "s": 43.7,
+     "e": 44.16
+    },
+    {
+     "w": "menghubungkan",
+     "s": 44.16,
+     "e": 44.76
+    },
+    {
+     "w": "ide",
+     "s": 44.76,
+     "e": 45.0
+    },
+    {
+     "w": "-ide",
+     "s": 45.0,
+     "e": 45.26
+    },
+    {
+     "w": "yang",
+     "s": 45.26,
+     "e": 45.5
+    },
+    {
+     "w": "tak",
+     "s": 45.5,
+     "e": 45.7
+    },
+    {
+     "w": "berhubungan.",
+     "s": 45.7,
+     "e": 46.32
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Peneliti di Paris membuktikannya tahun 2021.",
+   "start": 46.76,
+   "end": 49.22,
+   "words": [
+    {
+     "w": "Peneliti",
+     "s": 46.76,
+     "e": 47.16
+    },
+    {
+     "w": "di",
+     "s": 47.16,
+     "e": 47.36
+    },
+    {
+     "w": "Paris",
+     "s": 47.36,
+     "e": 47.58
+    },
+    {
+     "w": "membuktikannya",
+     "s": 47.58,
+     "e": 48.38
+    },
+    {
+     "w": "tahun",
+     "s": 48.38,
+     "e": 48.68
+    },
+    {
+     "w": "2021.",
+     "s": 48.68,
+     "e": 49.22
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Orang yang sempat masuk N1, delapan puluh tiga persen menemukan jalan pintas soal matematika.",
+   "start": 50.12,
+   "end": 55.38,
+   "words": [
+    {
+     "w": "Orang",
+     "s": 50.12,
+     "e": 50.46
+    },
+    {
+     "w": "yang",
+     "s": 50.46,
+     "e": 50.58
+    },
+    {
+     "w": "sempat",
+     "s": 50.58,
+     "e": 50.88
+    },
+    {
+     "w": "masuk",
+     "s": 50.88,
+     "e": 51.08
+    },
+    {
+     "w": "N1,",
+     "s": 51.08,
+     "e": 51.72
+    },
+    {
+     "w": "delapan",
+     "s": 52.08,
+     "e": 52.365
+    },
+    {
+     "w": "puluh",
+     "s": 52.365,
+     "e": 52.65
+    },
+    {
+     "w": "tiga",
+     "s": 52.65,
+     "e": 52.935
+    },
+    {
+     "w": "persen",
+     "s": 52.935,
+     "e": 53.22
+    },
+    {
+     "w": "menemukan",
+     "s": 53.22,
+     "e": 53.64
+    },
+    {
+     "w": "jalan",
+     "s": 53.64,
+     "e": 54.0
+    },
+    {
+     "w": "pintas",
+     "s": 54.0,
+     "e": 54.54
+    },
+    {
+     "w": "soal",
+     "s": 54.54,
+     "e": 54.78
+    },
+    {
+     "w": "matematika.",
+     "s": 54.78,
+     "e": 55.38
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Yang tetap terjaga cuma tiga puluh satu persen.",
+   "start": 55.38,
+   "end": 58.38,
+   "words": [
+    {
+     "w": "Yang",
+     "s": 55.38,
+     "e": 55.86
+    },
+    {
+     "w": "tetap",
+     "s": 55.86,
+     "e": 56.16
+    },
+    {
+     "w": "terjaga",
+     "s": 56.16,
+     "e": 56.62
+    },
+    {
+     "w": "cuma",
+     "s": 56.62,
+     "e": 57.04
+    },
+    {
+     "w": "tiga",
+     "s": 57.04,
+     "e": 57.375
+    },
+    {
+     "w": "puluh",
+     "s": 57.375,
+     "e": 57.71
+    },
+    {
+     "w": "satu",
+     "s": 57.71,
+     "e": 58.045
+    },
+    {
+     "w": "persen.",
+     "s": 58.045,
+     "e": 58.38
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Jadi bukan bolanya yang bikin jenius, tapi momen setengah tidur itu tempat ide-ide liar bertemu.",
+   "start": 58.38,
+   "end": 64.52,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 58.38,
+     "e": 58.88
+    },
+    {
+     "w": "bukan",
+     "s": 58.88,
+     "e": 59.16
+    },
+    {
+     "w": "bolanya",
+     "s": 59.16,
+     "e": 59.68
+    },
+    {
+     "w": "yang",
+     "s": 59.68,
+     "e": 59.84
+    },
+    {
+     "w": "bikin",
+     "s": 59.84,
+     "e": 60.1
+    },
+    {
+     "w": "jenius,",
+     "s": 60.1,
+     "e": 60.44
+    },
+    {
+     "w": "tapi",
+     "s": 60.94,
+     "e": 61.2
+    },
+    {
+     "w": "momen",
+     "s": 61.2,
+     "e": 61.68
+    },
+    {
+     "w": "setengah",
+     "s": 61.68,
+     "e": 62.02
+    },
+    {
+     "w": "tidur",
+     "s": 62.02,
+     "e": 62.28
+    },
+    {
+     "w": "itu",
+     "s": 62.28,
+     "e": 62.56
+    },
+    {
+     "w": "tempat",
+     "s": 62.56,
+     "e": 63.32
+    },
+    {
+     "w": "ide",
+     "s": 63.32,
+     "e": 63.5
+    },
+    {
+     "w": "-ide",
+     "s": 63.5,
+     "e": 63.7
+    },
+    {
+     "w": "liar",
+     "s": 63.7,
+     "e": 64.06
+    },
+    {
+     "w": "bertemu.",
+     "s": 64.06,
+     "e": 64.52
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Coba malam ini, pegang kunci di atas piring dan tangkap idemu sebelum hilang.",
+   "start": 64.94,
+   "end": 69.5,
+   "words": [
+    {
+     "w": "Coba",
+     "s": 64.94,
+     "e": 65.18
+    },
+    {
+     "w": "malam",
+     "s": 65.18,
+     "e": 65.48
+    },
+    {
+     "w": "ini,",
+     "s": 65.48,
+     "e": 65.68
+    },
+    {
+     "w": "pegang",
+     "s": 66.0,
+     "e": 66.32
+    },
+    {
+     "w": "kunci",
+     "s": 66.32,
+     "e": 66.64
+    },
+    {
+     "w": "di",
+     "s": 66.64,
+     "e": 66.78
+    },
+    {
+     "w": "atas",
+     "s": 66.78,
+     "e": 66.98
+    },
+    {
+     "w": "piring",
+     "s": 66.98,
+     "e": 67.28
+    },
+    {
+     "w": "dan",
+     "s": 67.28,
+     "e": 67.7
+    },
+    {
+     "w": "tangkap",
+     "s": 67.7,
+     "e": 68.22
+    },
+    {
+     "w": "idemu",
+     "s": 68.22,
+     "e": 68.68
+    },
+    {
+     "w": "sebelum",
+     "s": 68.68,
+     "e": 69.16
+    },
+    {
+     "w": "hilang.",
+     "s": 69.16,
+     "e": 69.5
+    }
+   ]
+  }
+ ]
+}
