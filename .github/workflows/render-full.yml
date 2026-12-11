@@ -17,20 +17,31 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { chunk: c01, range: "1-120" }
-          - { chunk: c02, range: "121-240" }
-          - { chunk: c03, range: "241-360" }
-          - { chunk: c04, range: "361-480" }
-          - { chunk: c05, range: "481-600" }
-          - { chunk: c06, range: "601-720" }
-          - { chunk: c07, range: "721-840" }
-          - { chunk: c08, range: "841-960" }
-          - { chunk: c09, range: "961-1080" }
-          - { chunk: c10, range: "1081-1200" }
-          - { chunk: c11, range: "1201-1320" }
-          - { chunk: c12, range: "1321-1440" }
-          - { chunk: c13, range: "1441-1560" }
-          - { chunk: c14, range: "1561-1672" }
+          # frames 1-1400 (~195-210 s/frame measured): 94 frames/chunk
+          # = ~330 min/job incl. setup, under the 360-min limit.
+          - { chunk: c01, range: "1-94" }
+          - { chunk: c02, range: "95-188" }
+          - { chunk: c03, range: "189-282" }
+          - { chunk: c04, range: "283-376" }
+          - { chunk: c05, range: "377-470" }
+          - { chunk: c06, range: "471-564" }
+          - { chunk: c07, range: "565-658" }
+          - { chunk: c08, range: "659-752" }
+          - { chunk: c09, range: "753-846" }
+          - { chunk: c10, range: "847-940" }
+          - { chunk: c11, range: "941-1034" }
+          - { chunk: c12, range: "1035-1128" }
+          - { chunk: c13, range: "1129-1222" }
+          - { chunk: c14, range: "1223-1316" }
+          - { chunk: c15, range: "1317-1400" }
+          # frames 1401-1672 (S8 corkboard, ~300-320 s/frame: slowest
+          # shots, local full-size stills 390-473 s): 52-55 frames/chunk
+          # = ~295 min/job incl. setup, under the 360-min limit.
+          - { chunk: c16, range: "1401-1455" }
+          - { chunk: c17, range: "1456-1510" }
+          - { chunk: c18, range: "1511-1565" }
+          - { chunk: c19, range: "1566-1620" }
+          - { chunk: c20, range: "1621-1672" }
     steps:
       - uses: actions/checkout@v4
       - name: Cache Blender
